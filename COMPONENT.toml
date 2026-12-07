@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-looker"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools looker component"
 upstream = []
