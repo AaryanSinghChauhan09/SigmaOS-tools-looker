@@ -2,6 +2,8 @@
 #![allow(non_snake_case)]
 //! Looker LookML Dimension & Measure Resolver for SigmaOS
 
+pub mod lookml;
+
 #[derive(Debug, Clone, PartialEq)]
 pub enum AggregationType {
     Count,
