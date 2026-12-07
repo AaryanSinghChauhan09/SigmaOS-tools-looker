@@ -117,7 +117,6 @@ mod tests {
     }
 }
 
-
 #[cfg(test)]
 mod looker_extra_tests {
     use super::*;
@@ -138,13 +137,11 @@ mod looker_extra_tests {
         let view = LookMlView::new(
             "metrics",
             "db.metrics",
-            vec![
-                LookMlField::Measure {
-                    name: "avg_latency".into(),
-                    agg: AggregationType::Average,
-                    column: "latency_ms".into(),
-                },
-            ],
+            vec![LookMlField::Measure {
+                name: "avg_latency".into(),
+                agg: AggregationType::Average,
+                column: "latency_ms".into(),
+            }],
         );
         // Act
         let sql = view.generate_sql(&["avg_latency"]).unwrap();
@@ -158,13 +155,11 @@ mod looker_extra_tests {
         let view = LookMlView::new(
             "events",
             "db.events",
-            vec![
-                LookMlField::Measure {
-                    name: "total_events".into(),
-                    agg: AggregationType::Count,
-                    column: "id".into(),
-                },
-            ],
+            vec![LookMlField::Measure {
+                name: "total_events".into(),
+                agg: AggregationType::Count,
+                column: "id".into(),
+            }],
         );
         // Act
         let sql = view.generate_sql(&["total_events"]).unwrap();
