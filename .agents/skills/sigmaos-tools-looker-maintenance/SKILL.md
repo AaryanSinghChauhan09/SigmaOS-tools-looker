@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-looker-maintenance
-description: Maintain SigmaOS-tools-looker (system): tools looker component
+description: "Maintain SigmaOS-tools-looker (system): tools looker component"
 ---
 
 # SigmaOS-tools-looker Maintenance & Parity Skill
