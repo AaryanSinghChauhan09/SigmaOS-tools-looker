@@ -4,7 +4,7 @@ tools looker component
 
 ## Overview
 
-`SigmaOS-tools-looker` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-looker` — Looker LookML Dimension & Measure Resolver for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
