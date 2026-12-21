@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools looker component
+- **Description:** Looker LookML Dimension & Measure Resolver for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-looker` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

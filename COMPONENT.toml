@@ -3,7 +3,7 @@ name = "SigmaOS-tools-looker"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools looker component"
+description = "Looker LookML Dimension & Measure Resolver for SigmaOS"
 upstream = []
 
 [contract]
