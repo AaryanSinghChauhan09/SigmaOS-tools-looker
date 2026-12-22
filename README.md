@@ -1,6 +1,6 @@
 # SigmaOS-tools-looker
 
-- **Description:** tools looker component
+- **Description:** Looker LookML Dimension & Measure Resolver for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~387 non-empty LOC
 - **Tests:** `tests/` present
