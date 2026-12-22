@@ -4,7 +4,7 @@ tools looker component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-looker`
 - **Maturity:** Implemented
 - **Language:** rust
 
