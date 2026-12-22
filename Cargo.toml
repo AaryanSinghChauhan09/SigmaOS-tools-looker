@@ -2,7 +2,7 @@
 name = "SigmaOS-tools-looker"
 version = "0.1.0"
 edition = "2021"
-description = "Looker LookML dimension and measure resolver"
+description = "Looker LookML Dimension & Measure Resolver for SigmaOS"
 license = "GPL-3.0-or-later"
 
 [dependencies]
